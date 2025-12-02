@@ -1,0 +1,75 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ju_mo\\AI Projects\\Windows Port Scaner\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B2C5FE1E-4F9A-4F54-B94D-FD8763E996F7}|port_scaner\\port_scaner.csproj|c:\\users\\ju_mo\\ai projects\\windows port scaner\\port_scaner\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2C5FE1E-4F9A-4F54-B94D-FD8763E996F7}|port_scaner\\port_scaner.csproj|solutionrelative:port_scaner\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ju_mo\\AI Projects\\Windows Port Scaner\\port_scaner\\port_scaner.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:port_scaner\\port_scaner.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ju_mo\\AI Projects\\Windows Port Scaner\\CppProperties.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CppProperties.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ju_mo\\AI Projects\\Windows Port Scaner\\port_scaner\\Program.cs",
+              "RelativeDocumentMoniker": "port_scaner\\Program.cs",
+              "ToolTip": "C:\\Users\\ju_mo\\AI Projects\\Windows Port Scaner\\port_scaner\\Program.cs",
+              "RelativeToolTip": "port_scaner\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T18:29:26.527Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CppProperties.json",
+              "DocumentMoniker": "C:\\Users\\ju_mo\\AI Projects\\Windows Port Scaner\\CppProperties.json",
+              "RelativeDocumentMoniker": "CppProperties.json",
+              "ToolTip": "C:\\Users\\ju_mo\\AI Projects\\Windows Port Scaner\\CppProperties.json",
+              "RelativeToolTip": "CppProperties.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-01T18:26:52.362Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "port_scaner.c",
+              "DocumentMoniker": "C:\\Users\\ju_mo\\AI Projects\\Windows Port Scaner\\port_scaner\\port_scaner.c",
+              "RelativeDocumentMoniker": "port_scaner\\port_scaner.c",
+              "ToolTip": "C:\\Users\\ju_mo\\AI Projects\\Windows Port Scaner\\port_scaner\\port_scaner.c",
+              "RelativeToolTip": "port_scaner\\port_scaner.c",
+              "ViewState": "AgIAACsAAAAAAAAAAAAUwH4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2025-12-01T18:25:27.241Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
